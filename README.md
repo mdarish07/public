@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0922-sort-array-by-parity-ii](https://github.com/mdarish07/public/tree/master/0922-sort-array-by-parity-ii) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/mdarish07/public/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0989-add-to-array-form-of-integer](https://github.com/mdarish07/public/tree/master/0989-add-to-array-form-of-integer) |
+| [1051-height-checker](https://github.com/mdarish07/public/tree/master/1051-height-checker) |
 | [1052-grumpy-bookstore-owner](https://github.com/mdarish07/public/tree/master/1052-grumpy-bookstore-owner) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/mdarish07/public/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/mdarish07/public/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/mdarish07/public/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0905-sort-array-by-parity](https://github.com/mdarish07/public/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/mdarish07/public/tree/master/0922-sort-array-by-parity-ii) |
+| [1051-height-checker](https://github.com/mdarish07/public/tree/master/1051-height-checker) |
 | [1331-rank-transform-of-an-array](https://github.com/mdarish07/public/tree/master/1331-rank-transform-of-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/mdarish07/public/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/mdarish07/public/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -355,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/mdarish07/public/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/mdarish07/public/tree/master/1051-height-checker) |
 ## Enumeration
 |  |
 | ------- |
@@ -466,4 +469,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0101-symmetric-tree](https://github.com/mdarish07/public/tree/master/0101-symmetric-tree) |
 | [0404-sum-of-left-leaves](https://github.com/mdarish07/public/tree/master/0404-sum-of-left-leaves) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/mdarish07/public/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
