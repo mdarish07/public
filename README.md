@@ -179,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/mdarish07/public/tree/master/0067-add-binary) |
 | [0136-single-number](https://github.com/mdarish07/public/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/mdarish07/public/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/mdarish07/public/tree/master/0231-power-of-two) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/mdarish07/public/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/mdarish07/public/tree/master/0013-roman-to-integer) |
+| [0067-add-binary](https://github.com/mdarish07/public/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/mdarish07/public/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/mdarish07/public/tree/master/0171-excel-sheet-column-number) |
 | [0231-power-of-two](https://github.com/mdarish07/public/tree/master/0231-power-of-two) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/mdarish07/public/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/mdarish07/public/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/mdarish07/public/tree/master/0058-length-of-last-word) |
+| [0067-add-binary](https://github.com/mdarish07/public/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/mdarish07/public/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/mdarish07/public/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/mdarish07/public/tree/master/0242-valid-anagram) |
@@ -300,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/mdarish07/public/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/mdarish07/public/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/mdarish07/public/tree/master/0844-backspace-string-compare) |
 | [1603-design-parking-system](https://github.com/mdarish07/public/tree/master/1603-design-parking-system) |
